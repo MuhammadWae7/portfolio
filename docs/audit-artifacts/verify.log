@@ -1,0 +1,178 @@
+
+> mahammad-wael-portfolio@1.0.0 verify
+> npm run check && npm test && npm run build
+
+
+> mahammad-wael-portfolio@1.0.0 check
+> tsc --noEmit && node scripts/check-scripts.mjs
+
+JavaScript syntax: 15 files checked
+
+> mahammad-wael-portfolio@1.0.0 test
+> node --test
+
+TAP version 13
+# Subtest: catalog recovery preserves valid edits and restores invalid fields from the seed
+ok 1 - catalog recovery preserves valid edits and restores invalid fields from the seed
+  ---
+  duration_ms: 8.043767
+  type: 'test'
+  ...
+# Subtest: order recovery retains valid history and rejects malformed totals, dates and lines
+ok 2 - order recovery retains valid history and rejects malformed totals, dates and lines
+  ---
+  duration_ms: 2.923265
+  type: 'test'
+  ...
+# Subtest: user recovery rejects malformed accounts and duplicate IDs or emails
+ok 3 - user recovery rejects malformed accounts and duplicate IDs or emails
+  ---
+  duration_ms: 0.739616
+  type: 'test'
+  ...
+# Subtest: activity recovery rejects invalid dates and caps the visible history
+ok 4 - activity recovery rejects invalid dates and caps the visible history
+  ---
+  duration_ms: 0.780692
+  type: 'test'
+  ...
+# Subtest: both generated languages reference existing media and demos
+ok 5 - both generated languages reference existing media and demos
+  ---
+  duration_ms: 7.799503
+  type: 'test'
+  ...
+# Subtest: configured public URLs produce absolute reciprocal language links under a subdirectory
+ok 6 - configured public URLs produce absolute reciprocal language links under a subdirectory
+  ---
+  duration_ms: 1.100213
+  type: 'test'
+  ...
+# Subtest: configured demo URLs are escaped when emitted into HTML
+ok 7 - configured demo URLs are escaped when emitted into HTML
+  ---
+  duration_ms: 1.32438
+  type: 'test'
+  ...
+# Subtest: the displayed price, shipping and receipt agree at the free shipping threshold
+ok 8 - the displayed price, shipping and receipt agree at the free shipping threshold
+  ---
+  duration_ms: 33.344776
+  type: 'test'
+  ...
+# Subtest: undo merges matching items and respects stock changed since removal
+ok 9 - undo merges matching items and respects stock changed since removal
+  ---
+  duration_ms: 2.997193
+  type: 'test'
+  ...
+# Subtest: unavailable lines prevent the entire order without consuming other stock
+ok 10 - unavailable lines prevent the entire order without consuming other stock
+  ---
+  duration_ms: 1.038108
+  type: 'test'
+  ...
+# Subtest: invalid edits leave prices and all sizes intact
+ok 11 - invalid edits leave prices and all sizes intact
+  ---
+  duration_ms: 1.710211
+  type: 'test'
+  ...
+# Subtest: persisted cart lines are validated, merged and made numeric
+ok 12 - persisted cart lines are validated, merged and made numeric
+  ---
+  duration_ms: 1.17236
+  type: 'test'
+  ...
+# Subtest: a tampered cart quantity is rejected without consuming stock
+ok 13 - a tampered cart quantity is rejected without consuming stock
+  ---
+  duration_ms: 0.654073
+  type: 'test'
+  ...
+# Subtest: signed-in shoppers keep an order even when the receipt email differs
+ok 14 - signed-in shoppers keep an order even when the receipt email differs
+  ---
+  duration_ms: 0.633783
+  type: 'test'
+  ...
+# Subtest: profile edits reject blank names and keep saved details
+ok 15 - profile edits reject blank names and keep saved details
+  ---
+  duration_ms: 0.689372
+  type: 'test'
+  ...
+# Subtest: bulk changes apply once per product even when IDs repeat
+ok 16 - bulk changes apply once per product even when IDs repeat
+  ---
+  duration_ms: 0.724749
+  type: 'test'
+  ...
+# Subtest: duplicate cart lines cannot collectively exceed available stock
+ok 17 - duplicate cart lines cannot collectively exceed available stock
+  ---
+  duration_ms: 0.917033
+  type: 'test'
+  ...
+# Subtest: concurrent registration creates only one account for an email
+ok 18 - concurrent registration creates only one account for an email
+  ---
+  duration_ms: 20.330249
+  type: 'test'
+  ...
+# Subtest: new order numbers do not collide with gaps in saved history
+ok 19 - new order numbers do not collide with gaps in saved history
+  ---
+  duration_ms: 1.056231
+  type: 'test'
+  ...
+# Subtest: accepted accounts survive a storage round trip and oversized names are rejected
+ok 20 - accepted accounts survive a storage round trip and oversized names are rejected
+  ---
+  duration_ms: 2.796396
+  type: 'test'
+  ...
+# Subtest: admin access follows the current user record
+ok 21 - admin access follows the current user record
+  ---
+  duration_ms: 0.578824
+  type: 'test'
+  ...
+# Subtest: malformed persisted records recover without breaking initialization
+ok 22 - malformed persisted records recover without breaking initialization
+  ---
+  duration_ms: 5.541713
+  type: 'test'
+  ...
+1..22
+# tests 22
+# suites 0
+# pass 22
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 337.831701
+
+> mahammad-wael-portfolio@1.0.0 build
+> vite build
+
+vite v8.4.2 building client environment for production...
+transforming...
+✓ 15 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/assets/ibm-plex-mono-latin-500-normal-DCk7SIos.woff2        14.90 kB
+dist/assets/manrope-latin-wght-normal-B6Sd7_ZV.woff2             24.53 kB
+dist/index.html                                                  39.63 kB │ gzip:  7.44 kB
+dist/ar/index.html                                               43.66 kB │ gzip:  8.14 kB
+dist/assets/caveat-latin-600-normal-zlTlWIYU.woff2               51.22 kB
+dist/assets/noto-sans-arabic-arabic-wght-normal-BhzieyvS.woff2  165.96 kB
+dist/assets/ar-BKOmX46X.css                                       1.55 kB │ gzip:  0.71 kB
+dist/assets/main-DBW5g2Yg.css                                    40.35 kB │ gzip: 10.21 kB
+dist/assets/main-CZZWP8Rd.js                                     14.64 kB │ gzip:  5.89 kB
+dist/assets/scene-D4muEH-u.js                                    17.51 kB │ gzip:  7.96 kB
+dist/assets/three-core-5cP7mwkx.js                              196.71 kB │ gzip: 52.55 kB
+dist/assets/three-webgl-Rn71-q1r.js                             352.35 kB │ gzip: 84.23 kB
+
+✓ built in 321ms

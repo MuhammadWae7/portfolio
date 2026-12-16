@@ -1,0 +1,146 @@
+
+> mahammad-wael-portfolio@1.0.0 test
+> node --test
+
+TAP version 13
+# Subtest: catalog recovery preserves valid edits and restores invalid fields from the seed
+ok 1 - catalog recovery preserves valid edits and restores invalid fields from the seed
+  ---
+  duration_ms: 9.546281
+  type: 'test'
+  ...
+# Subtest: order recovery retains valid history and rejects malformed totals, dates and lines
+ok 2 - order recovery retains valid history and rejects malformed totals, dates and lines
+  ---
+  duration_ms: 2.379306
+  type: 'test'
+  ...
+# Subtest: user recovery rejects malformed accounts and duplicate IDs or emails
+ok 3 - user recovery rejects malformed accounts and duplicate IDs or emails
+  ---
+  duration_ms: 0.754334
+  type: 'test'
+  ...
+# Subtest: activity recovery rejects invalid dates and caps the visible history
+ok 4 - activity recovery rejects invalid dates and caps the visible history
+  ---
+  duration_ms: 1.142645
+  type: 'test'
+  ...
+# Subtest: both generated languages reference existing media and demos
+ok 5 - both generated languages reference existing media and demos
+  ---
+  duration_ms: 12.021587
+  type: 'test'
+  ...
+# Subtest: configured public URLs produce absolute reciprocal language links under a subdirectory
+ok 6 - configured public URLs produce absolute reciprocal language links under a subdirectory
+  ---
+  duration_ms: 1.644547
+  type: 'test'
+  ...
+# Subtest: configured demo URLs are escaped when emitted into HTML
+ok 7 - configured demo URLs are escaped when emitted into HTML
+  ---
+  duration_ms: 1.837866
+  type: 'test'
+  ...
+# Subtest: the displayed price, shipping and receipt agree at the free shipping threshold
+ok 8 - the displayed price, shipping and receipt agree at the free shipping threshold
+  ---
+  duration_ms: 37.765931
+  type: 'test'
+  ...
+# Subtest: undo merges matching items and respects stock changed since removal
+ok 9 - undo merges matching items and respects stock changed since removal
+  ---
+  duration_ms: 2.911129
+  type: 'test'
+  ...
+# Subtest: unavailable lines prevent the entire order without consuming other stock
+ok 10 - unavailable lines prevent the entire order without consuming other stock
+  ---
+  duration_ms: 1.212564
+  type: 'test'
+  ...
+# Subtest: invalid edits leave prices and all sizes intact
+ok 11 - invalid edits leave prices and all sizes intact
+  ---
+  duration_ms: 1.92727
+  type: 'test'
+  ...
+# Subtest: persisted cart lines are validated, merged and made numeric
+ok 12 - persisted cart lines are validated, merged and made numeric
+  ---
+  duration_ms: 1.664935
+  type: 'test'
+  ...
+# Subtest: a tampered cart quantity is rejected without consuming stock
+ok 13 - a tampered cart quantity is rejected without consuming stock
+  ---
+  duration_ms: 0.874991
+  type: 'test'
+  ...
+# Subtest: signed-in shoppers keep an order even when the receipt email differs
+ok 14 - signed-in shoppers keep an order even when the receipt email differs
+  ---
+  duration_ms: 0.672037
+  type: 'test'
+  ...
+# Subtest: profile edits reject blank names and keep saved details
+ok 15 - profile edits reject blank names and keep saved details
+  ---
+  duration_ms: 0.8225
+  type: 'test'
+  ...
+# Subtest: bulk changes apply once per product even when IDs repeat
+ok 16 - bulk changes apply once per product even when IDs repeat
+  ---
+  duration_ms: 0.842339
+  type: 'test'
+  ...
+# Subtest: duplicate cart lines cannot collectively exceed available stock
+ok 17 - duplicate cart lines cannot collectively exceed available stock
+  ---
+  duration_ms: 0.763278
+  type: 'test'
+  ...
+# Subtest: concurrent registration creates only one account for an email
+ok 18 - concurrent registration creates only one account for an email
+  ---
+  duration_ms: 21.729371
+  type: 'test'
+  ...
+# Subtest: new order numbers do not collide with gaps in saved history
+ok 19 - new order numbers do not collide with gaps in saved history
+  ---
+  duration_ms: 0.893959
+  type: 'test'
+  ...
+# Subtest: accepted accounts survive a storage round trip and oversized names are rejected
+ok 20 - accepted accounts survive a storage round trip and oversized names are rejected
+  ---
+  duration_ms: 3.542471
+  type: 'test'
+  ...
+# Subtest: admin access follows the current user record
+ok 21 - admin access follows the current user record
+  ---
+  duration_ms: 0.584256
+  type: 'test'
+  ...
+# Subtest: malformed persisted records recover without breaking initialization
+ok 22 - malformed persisted records recover without breaking initialization
+  ---
+  duration_ms: 6.468633
+  type: 'test'
+  ...
+1..22
+# tests 22
+# suites 0
+# pass 22
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 483.652105

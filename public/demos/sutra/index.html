@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SUTRA — Menswear cut for real weather</title>
+<meta name="description" content="SUTRA — bold menswear for cold months. Outerwear, knitwear, shirts, bottoms and accessories. Free shipping over $150.">
+<meta name="theme-color" content="#F2E8D5">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23040404'/%3E%3Ctext x='32' y='45' font-family='Arial Black,Arial' font-size='38' font-weight='900' fill='%23FCB861' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.pexels.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Outfit:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-view="store">
+<a class="skip-link" href="#main">Skip to content</a>
+
+<div id="announce" class="announce">
+  <p class="vh">Free shipping over $150. 30-day returns. Fall drop 03 is live now.</p>
+  <div class="announce__track" aria-hidden="true">
+    <span>FREE SHIPPING OVER $150</span><span>30-DAY NO-DRAMA RETURNS</span><span>FALL DROP 03 — LIVE NOW</span>
+    <span>FREE SHIPPING OVER $150</span><span>30-DAY NO-DRAMA RETURNS</span><span>FALL DROP 03 — LIVE NOW</span>
+  </div>
+  <button class="announce__pause" type="button" data-action="toggle-announcement" aria-label="Pause announcements">Pause</button>
+</div>
+
+<header id="siteHeader" class="site-header">
+  <div class="wrap header-inner">
+    <button class="icon-btn menu-btn" data-action="open-menu" aria-label="Open menu">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <a class="logo" href="#/" aria-label="SUTRA home">SUTRA<span class="logo__dot" aria-hidden="true"></span></a>
+    <nav class="main-nav" aria-label="Primary">
+      <a href="#/shop" data-nav="shop">Shop all</a>
+      <a href="#/shop?cat=outerwear" data-nav="outerwear">Outerwear</a>
+      <a href="#/shop?cat=knitwear" data-nav="knitwear">Knitwear</a>
+      <a href="#/shop?cat=shirts" data-nav="shirts">Shirts</a>
+      <a href="#/shop?cat=bottoms" data-nav="bottoms">Bottoms</a>
+      <a href="#/shop?cat=accessories" data-nav="accessories">Accessories</a>
+      <a href="#/shop?sale=1" data-nav="sale" class="nav-sale">Sale</a>
+    </nav>
+    <div class="header-actions">
+      <a class="icon-btn" href="#/account" data-action="account-link" aria-label="Account">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+      </a>
+      <button class="icon-btn cart-btn" data-action="open-cart" aria-label="Open cart">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+        <span class="cart-count" id="cartCount" aria-live="polite" aria-label="Items in cart">0</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div id="menuSheet" class="menu-sheet" role="dialog" aria-modal="true" aria-label="Menu" hidden>
+  <div class="menu-sheet__head">
+    <span class="logo">SUTRA</span>
+    <button class="icon-btn" data-action="close-menu" aria-label="Close menu">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+  </div>
+  <nav class="menu-sheet__nav" aria-label="Mobile">
+    <a href="#/shop" data-action="close-menu">Shop all</a>
+    <a href="#/shop?cat=outerwear" data-action="close-menu">Outerwear</a>
+    <a href="#/shop?cat=knitwear" data-action="close-menu">Knitwear</a>
+    <a href="#/shop?cat=shirts" data-action="close-menu">Shirts</a>
+    <a href="#/shop?cat=bottoms" data-action="close-menu">Bottoms</a>
+    <a href="#/shop?cat=accessories" data-action="close-menu">Accessories</a>
+    <a href="#/shop?sale=1" data-action="close-menu" class="nav-sale">Sale</a>
+    <a href="#/account" data-action="close-menu">Account</a>
+    <a href="#/admin" data-action="close-menu" class="menu-admin">Admin console</a>
+  </nav>
+  <p class="menu-sheet__note">Free shipping over $150 · 30-day returns</p>
+</div>
+
+<main id="main" class="main" tabindex="-1">
+  <noscript><p class="wrap">Enable JavaScript to browse the demo store and try checkout.</p></noscript>
+</main>
+
+<footer id="siteFooter" class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <span class="logo logo--light">SUTRA</span>
+      <p>Menswear cut for real weather. Designed in small runs, built to outlast the season.</p>
+    </div>
+    <nav aria-label="Shop">
+      <h3>Shop</h3>
+      <a href="#/shop?cat=outerwear">Outerwear</a>
+      <a href="#/shop?cat=knitwear">Knitwear</a>
+      <a href="#/shop?cat=shirts">Shirts</a>
+      <a href="#/shop?cat=bottoms">Bottoms</a>
+      <a href="#/shop?cat=accessories">Accessories</a>
+    </nav>
+    <nav aria-label="Account">
+      <h3>Account</h3>
+      <a href="#/account">Sign in</a>
+      <a href="#/account">Order history</a>
+      <a href="#/account">Saved details</a>
+      <a href="#/admin">Admin console</a>
+    </nav>
+    <div class="footer-note">
+      <h3>The fine print</h3>
+      <p>Demo storefront. Catalog, orders and accounts live in your browser only — nothing is sent to a server, and checkout takes test cards, not real money.</p>
+    </div>
+  </div>
+  <div class="wrap footer-base">
+    <span>© 2026 SUTRA Supply Co.</span><span>Drop 03 · Fall/Winter</span>
+  </div>
+</footer>
+
+<nav id="tabBar" class="tab-bar" aria-label="Mobile navigation">
+  <a href="#/" data-action="tab-home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7h-6v7H4a1 1 0 0 1-1-1Z"/></svg>Home</a>
+  <a href="#/shop" data-action="tab-shop"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>Shop</a>
+  <a href="#/account" data-action="tab-account"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>Account</a>
+  <button data-action="open-cart"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>Cart</button>
+</nav>
+
+<div id="cartRoot"></div>
+<div id="overlayRoot"></div>
+<div id="toastRoot" class="toast-root" aria-live="polite" aria-atomic="false"></div>
+
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

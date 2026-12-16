@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.playwright/
+.venv/
+__pycache__/
+*.local
+.env
+.env.*
+!.env.example

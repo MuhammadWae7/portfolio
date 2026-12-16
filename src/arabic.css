@@ -1,0 +1,29 @@
+@font-face { font-family: "Noto Sans Arabic Variable"; src: url("@fontsource-variable/noto-sans-arabic/files/noto-sans-arabic-arabic-wght-normal.woff2") format("woff2"); font-weight: 100 900; font-display: swap; unicode-range: U+0600-06FF, U+0750-077F, U+0870-089F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF; }
+
+[lang="ar"] {
+  --sans: 'Noto Sans Arabic Variable', 'Manrope Variable', Tahoma, sans-serif;
+}
+[lang="ar"] .meta,
+[lang="ar"] .section-id,
+[lang="ar"] .hero-role,
+[lang="ar"] .scroll-link { font-family: var(--mono), var(--sans); letter-spacing: 0; }
+[lang="ar"] .locale-link { font-family: 'Manrope Variable', sans-serif; }
+[dir="rtl"] .hero h1 {
+  font-size: clamp(4rem, 8.05vw, 7.45rem);
+  letter-spacing: -.038em;
+  line-height: 1.11;
+}
+
+[dir="rtl"] :is(.grid-surface, .resume) { --grid-x: 23%; }
+[dir="rtl"] .section h2 { letter-spacing: -.045em; line-height: 1.16; }
+[dir="rtl"] .contact h2 { line-height: 1.2; }
+[dir="rtl"] .dossier-top p, [dir="rtl"] .resume-pane h3 { letter-spacing: -.022em; line-height: 1.55; }
+[dir="rtl"] .section-intro, [dir="rtl"] .case-intro, [dir="rtl"] .hero-text, [dir="rtl"] .resume-pane p { line-height: 1.8; }
+[dir="rtl"] .paper-layer { transform: translate(calc(-1 * var(--paper-x,15px)), var(--paper-y,13px)) rotate(calc(-1 * var(--paper-low,3.7deg))); scale: none; }
+[dir="rtl"] .paper-mid { transform: translate(calc(-1 * var(--paper-mid-x,7px)), var(--paper-mid-y,7px)) rotate(calc(-1 * var(--paper-mid,1.9deg))); }
+[dir="rtl"] :is(.hello > svg, .socials a > svg:last-child, .project-actions .button > svg, .shot-btn svg) { transform: scaleX(-1); }
+@media (max-width: 760px) {
+  [dir="rtl"] .hero h1 { font-size: clamp(3.6rem, 12.75vw, 6.4rem); }
+  [dir="rtl"] .primary-nav { gap: clamp(.52rem, 2.7vw, 1.3rem); }
+  [dir="rtl"] .contact h2 { font-size: clamp(2.4rem, 10.8vw, 5.9rem); }
+}
